@@ -10,7 +10,7 @@ namespace kryzhanovskyprostoe
     {
          static void Main(string[] args)
         {
-            Console.WriteLine("Привет, Git!");
+            Console.WriteLine("Версия программы 2. Добро пожаловать!");
             Console.ReadKey();
         }
     }
