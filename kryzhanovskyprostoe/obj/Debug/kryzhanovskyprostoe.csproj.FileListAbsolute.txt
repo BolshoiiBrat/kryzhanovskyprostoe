@@ -1,0 +1,7 @@
+P:\codevisualstudio\kryzhanovskyprostoe\kryzhanovskyprostoe\bin\Debug\kryzhanovskyprostoe.exe.config
+P:\codevisualstudio\kryzhanovskyprostoe\kryzhanovskyprostoe\bin\Debug\kryzhanovskyprostoe.exe
+P:\codevisualstudio\kryzhanovskyprostoe\kryzhanovskyprostoe\bin\Debug\kryzhanovskyprostoe.pdb
+P:\codevisualstudio\kryzhanovskyprostoe\kryzhanovskyprostoe\obj\Debug\kryzhanovskyprostoe.csproj.AssemblyReference.cache
+P:\codevisualstudio\kryzhanovskyprostoe\kryzhanovskyprostoe\obj\Debug\kryzhanovskyprostoe.csproj.CoreCompileInputs.cache
+P:\codevisualstudio\kryzhanovskyprostoe\kryzhanovskyprostoe\obj\Debug\kryzhanovskyprostoe.exe
+P:\codevisualstudio\kryzhanovskyprostoe\kryzhanovskyprostoe\obj\Debug\kryzhanovskyprostoe.pdb
