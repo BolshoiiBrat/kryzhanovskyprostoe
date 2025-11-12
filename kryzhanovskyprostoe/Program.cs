@@ -8,9 +8,9 @@ namespace kryzhanovskyprostoe
 {
     internal class Program
     {
-        static void Main(string[] args)
+         static void Main(string[] args)
         {
-            Console.WriteLine("...");
+            Console.WriteLine("Привет, Git!");
             Console.ReadKey();
         }
     }
